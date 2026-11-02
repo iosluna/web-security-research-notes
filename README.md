@@ -19,6 +19,7 @@
 | ICKEY / 云汉搜索 | 获取动态签名脚本并生成搜索参数 `p` | [案例说明](09-ickey-param-sign/README.md) |
 | 易车汽车参数接口 | 生成 `x-sign`，并在网页 challenge 中构造天御 `tws2_*` Cookie | [案例说明](10-yiche-api-sign/README.md) |
 | 成都市市场监督管理局 | 瑞数 400/412 挑战与动态 XHR URL 改写；拆分 sdenv 接口调用和旧 VM 补环境诊断 | [案例说明](11-chengdu-samr-ruishu/README.md) |
+| 大然航空机票搜索 | 注册/登录 MD5 口令与会话 Cookie `sid`/`tn`；按城市矩阵调用搜索接口，设备指纹上报未阻断业务 | [案例说明](12-bingtrip/README.md) |
 
 ## 目录结构
 
@@ -67,15 +68,24 @@ README.md
 │   └── code/
 │       ├── yiche_sign.py
 │       └── tianyu_cookie.py
-└── 11-chengdu-samr-ruishu/
+├── 11-chengdu-samr-ruishu/
+│   ├── README.md
+│   ├── docs/ruishu-xhr-replay.md
+│   └── code/
+│       ├── call_list_api.py
+│       ├── list_api.py
+│       ├── .gitignore
+│       ├── env/
+│       └── sdenv/
+└── 12-bingtrip/
     ├── README.md
-    ├── docs/ruishu-xhr-replay.md
+    ├── docs/interfaces.md
     └── code/
-        ├── call_list_api.py
-        ├── list_api.py
-        ├── .gitignore
-        ├── env/
-        └── sdenv/
+        ├── register_email.py
+        ├── login_session.py
+        ├── search_crawler.py
+        ├── proxy_pool.py
+        └── .gitignore
 ```
 
 每个分站 README 介绍该网点的解决思路、代码入口、运行依赖及验收边界。HTTP 200 不单独等于业务成功；目标策略变化后需重新验证。
