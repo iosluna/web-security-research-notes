@@ -18,6 +18,7 @@
 | POI86 地理数据 | 图形验证码、会话复用及 GeoJSON ZIP 响应解析 | [案例说明](08-poi86-captcha/README.md) |
 | ICKEY / 云汉搜索 | 获取动态签名脚本并生成搜索参数 `p` | [案例说明](09-ickey-param-sign/README.md) |
 | 易车汽车参数接口 | 生成 `x-sign`，并在网页 challenge 中构造天御 `tws2_*` Cookie | [案例说明](10-yiche-api-sign/README.md) |
+| 成都市市场监督管理局 | 瑞数 400/412 挑战与动态 XHR URL 改写；拆分 sdenv 接口调用和旧 VM 补环境诊断 | [案例说明](11-chengdu-samr-ruishu/README.md) |
 
 ## 目录结构
 
@@ -61,11 +62,20 @@ README.md
 │   └── code/
 │       ├── ickey_challenge.js
 │       └── ickey_signer.py
-└── 10-yiche-api-sign/
+├── 10-yiche-api-sign/
+│   ├── README.md
+│   └── code/
+│       ├── yiche_sign.py
+│       └── tianyu_cookie.py
+└── 11-chengdu-samr-ruishu/
     ├── README.md
+    ├── docs/ruishu-xhr-replay.md
     └── code/
-        ├── yiche_sign.py
-        └── tianyu_cookie.py
+        ├── call_list_api.py
+        ├── list_api.py
+        ├── .gitignore
+        ├── env/
+        └── sdenv/
 ```
 
 每个分站 README 介绍该网点的解决思路、代码入口、运行依赖及验收边界。HTTP 200 不单独等于业务成功；目标策略变化后需重新验证。
@@ -84,9 +94,5 @@ README.md
 本仓库文档及原创代码按 [MIT License](LICENSE) 发布。第三方依赖、站点资源及明确注明来源的材料不包含在本许可授予范围内。
 
 免责声明：本仓库仅供学习、授权测试与合规研究。使用者须自行确认授权并遵守适用法律、隐私和数据保护要求；维护者不对未授权使用或由此造成的损失承担责任。
-
-
-
-
 
 
