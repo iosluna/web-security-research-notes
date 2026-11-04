@@ -1,0 +1,17 @@
+# 本地凭据及会话运行产物不提交。
+code/output/
+*.har
+*.jsonl
+*.csv
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+*.pyc
+材料/
+output/
+账号密码池.txt
+*token*
+*cookie*
+*credential*
+*proxy*

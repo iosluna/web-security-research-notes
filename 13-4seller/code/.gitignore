@@ -1,0 +1,13 @@
+# 本地账号、Cookie、抓包及运行结果不提交
+.env
+output/
+*.har
+*.jsonl
+*.csv
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+*.pyc
+账号密码池.txt
+category_rank_*.jsonl
