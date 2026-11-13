@@ -20,6 +20,7 @@
 | 易车汽车参数接口 | 生成 `x-sign`，并在网页 challenge 中构造天御 `tws2_*` Cookie | [案例说明](10-yiche-api-sign/README.md) |
 | 成都市市场监督管理局 | 瑞数 400/412 挑战与动态 XHR URL 改写；拆分 sdenv 接口调用和旧 VM 补环境诊断 | [案例说明](11-chengdu-samr-ruishu/README.md) |
 | 大然航空机票搜索 | 注册/登录 MD5 口令与会话 Cookie `sid`/`tn`；按城市矩阵调用搜索接口，设备指纹上报未阻断业务 | [案例说明](12-bingtrip/README.md) |
+| 4Seller 商品分类榜单 | 登录密码客户端加密、`userToken` 会话复用、图片验证码及可选邮箱二次验证；记录分类列表分页协议和表单 Content-Type 排错 | [案例说明](13-4seller/README.md) |
 
 ## 目录结构
 
@@ -85,6 +86,13 @@ README.md
         ├── login_session.py
         ├── search_crawler.py
         ├── proxy_pool.py
+        └── .gitignore
+└── 13-4seller/
+    ├── README.md
+    ├── docs/protocol-and-troubleshooting.md
+    └── code/
+        ├── login_session.py
+        ├── category_list_crawler.py
         └── .gitignore
 ```
 
