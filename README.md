@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-按网点分别整理已完成案例的反爬、解决思路及代码。
+按网点分别整理已完成案例的反爬、解决思路及代码；另附方法记录与分析类文档（只写判断与思路，不含操作细节）。
 
 ## 案例索引
 
@@ -21,6 +21,13 @@
 | 成都市市场监督管理局 | 瑞数 400/412 挑战与动态 XHR URL 改写；拆分 sdenv 接口调用和旧 VM 补环境诊断 | [案例说明](11-chengdu-samr-ruishu/README.md) |
 | 大然航空机票搜索 | 注册/登录 MD5 口令与会话 Cookie `sid`/`tn`；按城市矩阵调用搜索接口，设备指纹上报未阻断业务 | [案例说明](12-bingtrip/README.md) |
 | 4Seller 商品分类榜单 | 登录密码客户端加密、`userToken` 会话复用、图片验证码及可选邮箱二次验证；记录分类列表分页协议和表单 Content-Type 排错 | [案例说明](13-4seller/README.md) |
+
+## 分析 / 方法记录
+
+| 主题 | 内容 | 文档 |
+|---|---|---|
+| Amazon 电商数据 | 多层访问控制叠加下的可行性、覆盖率与数据口径评估；仅黑盒观察，不含绕过细节 | [分析报告](14-Amazon/README.md) |
+| 阿里系 acw_sc__v2 动态参数挑战 | 代次判定、脚本可改性判断、未知量求解与闭环验证的研究思路；不含实现 | [方法记录](15-某里acw_sc__v2研究文档/README.md) |
 
 ## 目录结构
 
@@ -78,26 +85,29 @@ README.md
 │       ├── .gitignore
 │       ├── env/
 │       └── sdenv/
-└── 12-bingtrip/
-    ├── README.md
-    ├── docs/interfaces.md
-    └── code/
-        ├── register_email.py
-        ├── login_session.py
-        ├── search_crawler.py
-        ├── proxy_pool.py
-        └── .gitignore
-└── 13-4seller/
-    ├── README.md
-    ├── docs/protocol-and-troubleshooting.md
-    └── code/
-        ├── login_session.py
-        ├── category_list_crawler.py
-        └── .gitignore
+├── 12-bingtrip/
+│   ├── README.md
+│   ├── docs/interfaces.md
+│   └── code/
+│       ├── register_email.py
+│       ├── login_session.py
+│       ├── search_crawler.py
+│       ├── proxy_pool.py
+│       └── .gitignore
+├── 13-4seller/
+│   ├── README.md
+│   ├── docs/protocol-and-troubleshooting.md
+│   └── code/
+│       ├── login_session.py
+│       ├── category_list_crawler.py
+│       └── .gitignore
+├── 14-Amazon/
+│   └── README.md
+└── 15-某里acw_sc__v2研究文档/
+    └── README.md
 ```
 
-每个分站 README 介绍该网点的解决思路、代码入口、运行依赖及验收边界。HTTP 200 不单独等于业务成功；目标策略变化后需重新验证。
-
+分站 README 介绍该网点的解决思路、代码入口、运行依赖及验收边界；分析 / 方法记录类文档只写判断依据与思路，不含实现细节。HTTP 200 不单独等于业务成功；目标策略变化后需重新验证。
 
 ## 使用注意
 
