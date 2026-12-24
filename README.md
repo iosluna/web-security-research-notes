@@ -30,6 +30,7 @@
 | 阿里系 acw_sc__v2 动态参数挑战 | 代次判定、脚本可改性判断、未知量求解与闭环验证的研究思路；不含实现 | [方法记录](15-某里acw_sc__v2研究文档/README.md) |
 | Imperva / reese84 动态挑战 | 补环境执行器实测记录：家族识别（Incapsula 与 Imperva ABP/Distil）、两种协议变体、令牌携带方式实测、接新站必查清单；两站验证（一站点取得业务数据，另一站点令牌签发成功但业务数据被第二层 DataDome 阻断） | [流程与心得](16-Reese84/reese84流程.md) · [犯错点](16-Reese84/犯错点.md) |
 | 设备检查类动态挑战（DataDome） | 研究思路：链路分层、判定依据定位、环境一致性取舍、浏览器参与的混合方案与资源取舍；不含实现细节 | [研究思路](17-datadome/README.md) |
+| 上海网上房地产 | 瑞数 v6 动态 Cookie 与 XHR URL 后缀；纯算 Cookie + sdenv 窗口批量预签，一手房业务接口与字段记录 | [案例说明](18-上海房地产rsv6/README.md) |
 
 ## 目录结构
 
@@ -110,7 +111,9 @@ README.md
 ├── 16-Reese84/
 │   ├── reese84流程.md
 │   └── 犯错点.md
-└── 17-datadome/
+├── 17-datadome/
+│   └── README.md
+└── 18-上海房地产rsv6/
     └── README.md
 ```
 
